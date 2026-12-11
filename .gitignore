@@ -1,0 +1,17 @@
+# Internal briefs, research sources, and local drafts
+briefs/
+src-pages/
+sources.md
+README.md
+screenshot-*.png
+
+# Python and temporary files
+__pycache__/
+*.py[cod]
+*.tmp
+*.bak
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
